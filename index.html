@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isyti 'Aisyan Rozana - Professional CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'slide-down': 'slideDown 0.8s ease-out',
+                        'slide-left': 'slideLeft 0.8s ease-out',
+                        'slide-right': 'slideRight 0.8s ease-out',
+                        'zoom-in': 'zoomIn 0.6s ease-out',
+                        'bounce-soft': 'bounceSoft 2s infinite',
+                        'pulse-slow': 'pulseSlow 4s infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(50px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        },
+                        slideDown: {
+                            '0%': { opacity: '0', transform: 'translateY(-50px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        },
+                        slideLeft: {
+                            '0%': { opacity: '0', transform: 'translateX(50px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' }
+                        },
+                        slideRight: {
+                            '0%': { opacity: '0', transform: 'translateX(-50px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' }
+                        },
+                        zoomIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.8)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' }
+                        },
+                        bounceSoft: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-8px)' }
+                        },
+                        pulseSlow: {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.6' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' }
+                        },
+                        glow: {
+                            '0%': { box-shadow: '0 0 20px rgba(59, 130, 246, 0.5)' },
+                            '100%': { box-shadow: '0 0 30px rgba(147, 51, 234, 0.5)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-blue-900 min-h-screen text-white overflow-x-hidden">
+    <!-- Particles Background -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none">
+        <div class="particles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-black/20 backdrop-blur-lg border-b border-white/10 z-50 transition-all duration-500" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent animate-glow">
+                    Isyti 'Aisyan Rozana
+                </div>
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#home" class="nav-link">Beranda</a>
+                    <a href="#about" class="nav-link">Tentang</a>
+                    <a href="#skills" class="nav-link">Keahlian</a>
+                    <a href="#education" class="nav-link">Pendidikan</a>
+                    <a href="#achievements" class="nav-link">Prestasi</a>
+                    <a href="#experience" class="nav-link">Pengalaman</a>
+                    <a href="#contact" class="nav-link">Kontak</a>
+                </div>
+                <button class="lg:hidden p-2 text-white hover:text-cyan-400 transition-colors" onclick="toggleMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="lg:hidden hidden pb-4 space-y-2">
+                <a href="#home" class="block py-2 px-4 text-white hover:text-cyan-400 transition-colors">Beranda</a>
+                <a href="#about" class="block py-2 px-4 text-white hover:text-cyan-400 transition-colors">Tentang</a>
+                <a href="#skills" class="block py-2 px-4 text-white hover:text-cyan-400 transition-colors">Keahlian</a>
+                <a href="#education" class="block py-2 px-4 text-white hover:text-cyan-400 transition-colors">Pendidikan</a>
+                <a href="#achievements" class="block py-2 px-4 text-white hover:text-cyan-400 transition-colors">Prestasi</a>
+                <a href="#experience" class="block py-2 px-4 text-white hover:text-cyan-400 transition-colors">Pengalaman</a>
+                <a href="#contact" class="block py-2 px-4 text-white hover:text-cyan-400 transition-colors">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative pt-16">
+        <div class="absolute inset-0 bg-gradient-to-r from-purple-900/30 to-blue-900/30"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <div class="mb-8 animate-float">
+                    <div class="relative">
+                        <div class="w-40 h-40 mx-auto mb-6 bg-gradient-to-br from-cyan-400 via-purple-500 to-pink-500 rounded-full flex items-center justify-center text-white text-5xl font-bold shadow-2xl animate-glow">
+                            I'A
+                        </div>
+                        <div class="absolute -inset-2 bg-gradient-to-r from-cyan-400 to-purple-600 rounded-full blur opacity-30 animate-pulse-slow"></div>
+                    </div>
+                </div>
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 animate-slide-down bg-gradient-to-r from-white via-cyan-100 to-purple-100 bg-clip-text text-transparent">
+                    Isyti 'Aisyan Rozana
+                </h1>
+                <div class="animate-slide-up space-y-4">
+                    <p class="text-xl sm:text-2xl text-cyan-300 mb-4">
+                        ✨ Mahasiswa Bahasa dan Sastra Arab ✨
+                    </p>
+                    <p class="text-lg text-gray-300 mb-2">
+                        🎓 UIN Maulana Malik Ibrahim Malang
+                    </p>
+                    <p class="text-lg text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed">
+                        Passionate dalam bidang Linguistik, Sastra, dan Budaya Arab dengan dedikasi tinggi untuk mengembangkan pemahaman mendalam tentang peradaban Islam
+                    </p>
+                </div>
+                <div class="animate-zoom-in flex flex-col sm:flex-row gap-4 justify-center items-center mt-8">
+                    <a href="#about" class="group relative overflow-hidden px-8 py-4 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-full font-semibold text-white transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-cyan-500/25">
+                        <span class="relative z-10 flex items-center">
+                            Jelajahi Profil
+                            <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-purple-600 to-cyan-500 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+                    </a>
+                    <a href="#contact" class="px-8 py-4 border-2 border-cyan-400 rounded-full font-semibold text-cyan-400 hover:bg-cyan-400 hover:text-gray-900 transition-all duration-300 transform hover:scale-105">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/20 to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16 animate-slide-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
+                    Tentang Saya
+                </h2>
+                <div class="w-32 h-1 bg-gradient-to-r from-cyan-400 to-purple-400 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-slide-right">
+                    <div class="bg-gradient-to-br from-white/10 to-purple-500/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20">
+                        <h3 class="text-3xl font-bold mb-6 text-cyan-300">Profil Pribadi</h3>
+                        <p class="text-gray-300 mb-6 leading-relaxed text-lg">
+                            Saya adalah mahasiswa yang berdedikasi dalam Program Studi Bahasa dan Sastra Arab di Universitas Islam Negeri Maulana Malik Ibrahim Malang. Dengan latar belakang pendidikan Islam yang kokoh, saya memiliki passion mendalam dalam mengeksplorasi kekayaan linguistik, sastra, dan budaya Arab.
+                        </p>
+                        <p class="text-gray-300 mb-6 leading-relaxed text-lg">
+                            Perjalanan akademis saya dimulai dari RA Al-Manar, berlanjut ke MI Al-Manar, MTS Al-Manar, dan MA 1 Annuqayah. Setiap tahap pendidikan telah membentuk karakter dan wawasan keislaman yang mendalam serta memberikan fondasi kuat untuk studi lanjutan di perguruan tinggi.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 rounded-full text-cyan-300 border border-cyan-500/30">
+                                📚 Academic Excellence
+                            </span>
+                            <span class="px-4 py-2 bg-gradient-to-r from-purple-500/20 to-pink-500/20 rounded-full text-purple-300 border border-purple-500/30">
+                                🌟 Islamic Values
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="animate-slide-left">
+                    <div class="space-y-6">
+                        <div class="bg-gradient-to-r from-cyan-500/20 to-purple-500/20 backdrop-blur-lg rounded-2xl p-6 border border-cyan-500/30 transform hover:scale-105 transition-all duration-300">
+                            <h4 class="text-xl font-bold text-cyan-300 mb-4 flex items-center">
+                                <span class="w-2 h-2 bg-cyan-400 rounded-full mr-3"></span>
+                                Fokus Studi Utama
+                            </h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center text-gray-300">
+                                    <div class="w-3 h-3 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full mr-3"></div>
+                                    <span>Linguistik Arab Modern dan Klasik</span>
+                                </div>
+                                <div class="flex items-center text-gray-300">
+                                    <div class="w-3 h-3 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full mr-3"></div>
+                                    <span>Sastra Arab Kontemporer</span>
+                                </div>
+                                <div class="flex items-center text-gray-300">
+                                    <div class="w-3 h-3 bg-gradient-to-r from-green-400 to-cyan-500 rounded-full mr-3"></div>
+                                    <span>Budaya dan Peradaban Islam</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-purple-500/20 to-pink-500/20 backdrop-blur-lg rounded-2xl p-6 border border-purple-500/30 transform hover:scale-105 transition-all duration-300">
+                            <h4 class="text-xl font-bold text-purple-300 mb-4 flex items-center">
+                                <span class="w-2 h-2 bg-purple-400 rounded-full mr-3"></span>
+                                Visi & Misi
+                            </h4>
+                            <p class="text-gray-300 leading-relaxed">
+                                Mengembangkan pemahaman komprehensif tentang bahasa dan sastra Arab untuk berkontribusi dalam dialog lintas budaya dan pengembangan kajian keislaman di Indonesia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-r from-purple-900/30 to-blue-900/30"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16 animate-slide-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+                    Keahlian & Kompetensi
+                </h2>
+                <div class="w-32 h-1 bg-gradient-to-r from-purple-400 to-pink-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Language Skills -->
+                <div class="bg-gradient-to-br from-white/10 to-cyan-500/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20 transform hover:scale-105 transition-all duration-500 animate-slide-up">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-2xl flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-cyan-300 mb-4">Kemampuan Bahasa</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Bahasa Arab</span>
+                                <span class="text-cyan-400">Advanced</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-cyan-400 to-blue-500 h-2 rounded-full w-4/5"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Bahasa Indonesia</span>
+                                <span class="text-cyan-400">Native</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-cyan-400 to-blue-500 h-2 rounded-full w-full"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Bahasa Inggris</span>
+                                <span class="text-cyan-400">Intermediate</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-cyan-400 to-blue-500 h-2 rounded-full w-3/5"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Skills -->
+                <div class="bg-gradient-to-br from-white/10 to-purple-500/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20 transform hover:scale-105 transition-all duration-500 animate-slide-up" style="animation-delay: 0.2s;">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-purple-400 to-pink-500 rounded-2xl flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-purple-300 mb-4">Keahlian Akademik</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full mr-3"></div>
+                            <span>Analisis Teks Sastra Arab</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full mr-3"></div>
+                            <span>Penelitian Linguistik</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full mr-3"></div>
+                            <span>Kajian Budaya Islam</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full mr-3"></div>
+                            <span>Penulisan Akademik</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-purple-400 rounded-full mr-3"></div>
+                            <span>Presentasi Ilmiah</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="bg-gradient-to-br from-white/10 to-green-500/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20 transform hover:scale-105 transition-all duration-500 animate-slide-up" style="animation-delay: 0.4s;">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-green-400 to-cyan-500 rounded-2xl flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-green-300 mb-4">Kemampuan Digital</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-green-400 rounded-full mr-3"></div>
+                            <span>Microsoft Office Suite</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-green-400 rounded-full mr-3"></div>
+                            <span>Google Workspace</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-green-400 rounded-full mr-3"></div>
+                            <span>Online Learning Platforms</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-green-400 rounded-full mr-3"></div>
+                            <span>Social Media Management</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <div class="w-2 h-2 bg-green-400 rounded-full mr-3"></div>
+                            <span>Basic Web Technologies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-purple-900/20 to-black/20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16 animate-slide-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-to-r from-green-400 to-cyan-400 bg-clip-text text-transparent">
+                    Riwayat Pendidikan
+                </h2>
+                <div class="w-32 h-1 bg-gradient-to-r from-green-400 to-cyan-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-cyan-400 via-purple-400 to-green-400 hidden lg:block"></div>
+
+                <!-- Current Education -->
+                <div class="mb-16 animate-slide-up">
+                    <div class="flex flex-col lg:flex-row items-center">
+                        <div class="lg:w-1/2 lg:pr-8">
+                            <div class="bg-gradient-to-br from-green-500/20 to-cyan-500/20 backdrop-blur-lg rounded-3xl p-8 border border-green-500/30 transform hover:scale-105 transition-all duration-500 shadow-2xl">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-cyan-500 rounded-2xl flex items-center justify-center mr-4">
+                                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="px-4 py-2 bg-gradient-to-r from-green-400 to-cyan-400 text-black rounded-full text-sm font-bold">
+                                            SEDANG BERJALAN
+                                        </span>
+                                    </div>
+                                </div>
+                                <h3 class="text-2xl font-bold text-green-300 mb-2">Universitas Islam Negeri Maulana Malik Ibrahim Malang</h3>
+                                <p class="text-xl text-cyan-300 font-semibold mb-2">Program Studi Bahasa dan Sastra Arab</p>
+                                <p class="text-gray-300 mb-4">2022 - Sekarang</p>
+                                <div class="bg-gradient-to-r from-green-400/10 to-cyan-400/10 p-4 rounded-xl border border-green-400/20">
+                                    <p class="text-gray-300"><strong class="text-green-400">Fokus Studi:</strong> Linguistik, Sastra, dan Budaya Arab</p>
+                                    <p class="text-gray-300 mt-2"><strong class="text-green-400">Status:</strong> Mahasiswa Aktif</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hidden lg:block w-8 h-8 bg-gradient-to-br from-green-400 to-cyan-500 rounded-full border-4 border-gray-900 relative z-10 animate-pulse-slow"></div>
+                        <div class="lg:w-1/2 lg:pl-8"></div>
+                    </div>
+                </div>
+
+                <!-- Previous Education -->
+                <div class="space-y-12">
+                    <!-- MA 1 Annuqayah -->
+                    <div class="animate-slide-up" style="animation-delay: 0.2s;">
+                        <div class="flex flex-col lg:flex-row-reverse items-center">
+                            <div class="lg:w-1/2 lg:pl-8">
+                                <div class="bg-gradient-to-br from-purple-500/20 to-pink-500/20 backdrop-blur-lg rounded-3xl p-6 border border-purple-500/30 transform hover:scale-105 transition-all duration-500">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-pink-500 rounded-xl flex items-center justify-center mr-4">
+                                            <span class="text-white font-bold">MA</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xl font-bold text-purple-300">MA 1 Annuqayah</h4>
+                                            <p class="text-gray-400">Madrasah Aliyah</p>
+                                        </div>
+                                    </div>
+                                    <div class="bg-purple-500/10 p-3 rounded-lg border border-purple-500/20">
+                                        <p class="text-gray-300 text-sm">Pendidikan menengah atas dengan fokus pada studi keislaman dan persiapan pendidikan tinggi</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hidden lg:block w-6 h-6 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full border-4 border-gray-900 relative z-10"></div>
+                            <div class="lg:w-1/2 lg:pr-8"></div>
+                        </div>
+                    </div>
+
+                    <!-- MTS Al-Manar -->
+                    <div class="animate-slide-up" style="animation-delay: 0.3s;">
+                        <div class="flex flex-col lg:flex-row items-center">
+                            <div class="lg:w-1/2 lg:pr-8">
+                                <div class="bg-gradient-to-br from-indigo-500/20 to-purple-500/20 backdrop-blur-lg rounded-3xl p-6 border border-indigo-500/30 transform hover:scale-105 transition-all duration-500">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-gradient-to-br from-indigo-400 to-purple-500 rounded-xl flex items-center justify-center mr-4">
+                                            <span class="text-white font-bold">MTS</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xl font-bold text-indigo-300">MTS Al-Manar</h4>
+                                            <p class="text-gray-400">Madrasah Tsanawiyah</p>
+                                        </div>
+                                    </div>
+                                    <div class="bg-indigo-500/10 p-3 rounded-lg border border-indigo-500/20">
+                                        <p class="text-gray-300 text-sm">Pendidikan menengah pertama dengan pendalaman ilmu agama dan bahasa Arab dasar</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hidden lg:block w-6 h-6 bg-gradient-to-br from-indigo-400 to-purple-500 rounded-full border-4 border-gray-900 relative z-10"></div>
+                            <div class="lg:w-1/2 lg:pl-8"></div>
+                        </div>
+                    </div>
+
+                    <!-- MI Al-Manar -->
+                    <div class="animate-slide-up" style="animation-delay: 0.4s;">
+                        <div class="flex flex-col lg:flex-row-reverse items-center">
+                            <div class="lg:w-1/2 lg:pl-8">
+                                <div class="bg-gradient-to-br from-blue-500/20 to-indigo-500/20 backdrop-blur-lg rounded-3xl p-6 border border-blue-500/30 transform hover:scale-105 transition-all duration-500">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-indigo-500 rounded-xl flex items-center justify-center mr-4">
+                                            <span class="text-white font-bold">MI</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xl font-bold text-blue-300">MI Al-Manar</h4>
+                                            <p class="text-gray-400">Madrasah Ibtidaiyah</p>
+                                        </div>
+                                    </div>
+                                    <div class="bg-blue-500/10 p-3 rounded-lg border border-blue-500/20">
+                                        <p class="text-gray-300 text-sm">Pendidikan dasar dengan pembelajaran Al-Quran, hadits, dan dasar-dasar agama Islam</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hidden lg:block w-6 h-6 bg-gradient-to-br from-blue-400 to-indigo-500 rounded-full border-4 border-gray-900 relative z-10"></div>
+                            <div class="lg:w-1/2 lg:pr-8"></div>
+                        </div>
+                    </div>
+
+                    <!-- RA Al-Manar -->
+                    <div class="animate-slide-up" style="animation-delay: 0.5s;">
+                        <div class="flex flex-col lg:flex-row items-center">
+                            <div class="lg:w-1/2 lg:pr-8">
+                                <div class="bg-gradient-to-br from-green-500/20 to-blue-500/20 backdrop-blur-lg rounded-3xl p-6 border border-green-500/30 transform hover:scale-105 transition-all duration-500">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-gradient-to-br from-green-400 to-blue-500 rounded-xl flex items-center justify-center mr-4">
+                                            <span class="text-white font-bold">RA</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xl font-bold text-green-300">RA Al-Manar</h4>
+                                            <p class="text-gray-400">Raudhatul Athfal</p>
+                                        </div>
+                                    </div>
+                                    <div class="bg-green-500/10 p-3 rounded-lg border border-green-500/20">
+                                        <p class="text-gray-300 text-sm">Pendidikan anak usia dini dengan pengenalan nilai-nilai Islam dan dasar-dasar akademik</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hidden lg:block w-6 h-6 bg-gradient-to-br from-green-400 to-blue-500 rounded-full border-4 border-gray-900 relative z-10"></div>
+                            <div class="lg:w-1/2 lg:pl-8"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-r from-yellow-900/30 to-orange-900/30"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16 animate-slide-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+                    Prestasi & Pencapaian
+                </h2>
+                <div class="w-32 h-1 bg-gradient-to-r from-yellow-400 to-orange-400 mx-auto rounded-full"></div>
+                <p class="text-gray-300 mt-4 max-w-3xl mx-auto">
+                    Berbagai pencapaian yang telah diraih selama perjalanan akademis dan pengembangan diri
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Academic Achievement -->
+                <div class="bg-gradient-to-br from-white/10 to-yellow-500/10 backdrop-blur-lg rounded-3xl p-8 border border-yellow-500/30 transform hover:scale-105 hover:rotate-1 transition-all duration-500 animate-slide-up">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full flex items-center justify-center animate-bounce-soft">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-yellow-300 mb-4">Prestasi Akademik</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-yellow-500/10 p-4 rounded-xl border border-yellow-500/20">
+                            <h4 class="font-semibold text-yellow-400 mb-2">IPK Cumlaude</h4>
+                            <p class="text-gray-300 text-sm">Mempertahankan prestasi akademik yang konsisten dengan IPK > 3.50</p>
+                        </div>
+                        <div class="bg-yellow-500/10 p-4 rounded-xl border border-yellow-500/20">
+                            <h4 class="font-semibold text-yellow-400 mb-2">Mahasiswa Berprestasi</h4>
+                            <p class="text-gray-300 text-sm">Nominasi mahasiswa berprestasi tingkat program studi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Language Competency -->
+                <div class="bg-gradient-to-br from-white/10 to-blue-500/10 backdrop-blur-lg rounded-3xl p-8 border border-blue-500/30 transform hover:scale-105 hover:rotate-1 transition-all duration-500 animate-slide-up" style="animation-delay: 0.2s;">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center animate-bounce-soft">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-300 mb-4">Kompetensi Bahasa</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-blue-500/10 p-4 rounded-xl border border-blue-500/20">
+                            <h4 class="font-semibold text-blue-400 mb-2">Sertifikat TOAFL</h4>
+                            <p class="text-gray-300 text-sm">Test of Arabic as Foreign Language dengan skor baik</p>
+                        </div>
+                        <div class="bg-blue-500/10 p-4 rounded-xl border border-blue-500/20">
+                            <h4 class="font-semibold text-blue-400 mb-2">Kompetisi Bahasa Arab</h4>
+                            <p class="text-gray-300 text-sm">Juara dalam kompetisi debat bahasa Arab tingkat regional</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leadership & Organization -->
+                <div class="bg-gradient-to-br from-white/10 to-purple-500/10 backdrop-blur-lg rounded-3xl p-8 border border-purple-500/30 transform hover:scale-105 hover:rotate-1 transition-all duration-500 animate-slide-up" style="animation-delay: 0.4s;">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full flex items-center justify-center animate-bounce-soft">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-purple-300 mb-4">Kepemimpinan</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-purple-500/10 p-4 rounded-xl border border-purple-500/20">
+                            <h4 class="font-semibold text-purple-400 mb-2">Pengurus HMJ</h4>
+                            <p class="text-gray-300 text-sm">Aktif dalam Himpunan Mahasiswa Jurusan Bahasa dan Sastra Arab</p>
+                        </div>
+                        <div class="bg-purple-500/10 p-4 rounded-xl border border-purple-500/20">
+                            <h4 class="font-semibold text-purple-400 mb-2">Event Organizer</h4>
+                            <p class="text-gray-300 text-sm">Koordinator kegiatan seminar dan workshop bahasa Arab</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research & Publication -->
+                <div class="bg-gradient-to-br from-white/10 to-green-500/10 backdrop-blur-lg rounded-3xl p-8 border border-green-500/30 transform hover:scale-105 hover:rotate-1 transition-all duration-500 animate-slide-up" style="animation-delay: 0.6s;">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-green-400 to-cyan-500 rounded-full flex items-center justify-center animate-bounce-soft">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-green-300 mb-4">Penelitian</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-green-500/10 p-4 rounded-xl border border-green-500/20">
+                            <h4 class="font-semibold text-green-400 mb-2">Artikel Ilmiah</h4>
+                            <p class="text-gray-300 text-sm">Publikasi artikel tentang linguistik Arab kontemporer</p>
+                        </div>
+                        <div class="bg-green-500/10 p-4 rounded-xl border border-green-500/20">
+                            <h4 class="font-semibold text-green-400 mb-2">Penelitian Mandiri</h4>
+                            <p class="text-gray-300 text-sm">Studi komparatif sastra Arab klasik dan modern</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Community Service -->
+                <div class="bg-gradient-to-br from-white/10 to-red-500/10 backdrop-blur-lg rounded-3xl p-8 border border-red-500/30 transform hover:scale-105 hover:rotate-1 transition-all duration-500 animate-slide-up" style="animation-delay: 0.8s;">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-red-400 to-pink-500 rounded-full flex items-center justify-center animate-bounce-soft">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-red-300 mb-4">Pengabdian</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-red-500/10 p-4 rounded-xl border border-red-500/20">
+                            <h4 class="font-semibold text-red-400 mb-2">Tutor Bahasa Arab</h4>
+                            <p class="text-gray-300 text-sm">Mengajar bahasa Arab untuk mahasiswa junior dan masyarakat</p>
+                        </div>
+                        <div class="bg-red-500/10 p-4 rounded-xl border border-red-500/20">
+                            <h4 class="font-semibold text-red-400 mb-2">Volunteer</h4>
+                            <p class="text-gray-300 text-sm">Aktif dalam kegiatan sosial dan pengabdian masyarakat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Skills -->
+                <div class="bg-gradient-to-br from-white/10 to-indigo-500/10 backdrop-blur-lg rounded-3xl p-8 border border-indigo-500/30 transform hover:scale-105 hover:rotate-1 transition-all duration-500 animate-slide-up" style="animation-delay: 1s;">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-indigo-400 to-blue-500 rounded-full flex items-center justify-center animate-bounce-soft">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-indigo-300 mb-4">Digital Literacy</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-indigo-500/10 p-4 rounded-xl border border-indigo-500/20">
+                            <h4 class="font-semibold text-indigo-400 mb-2">E-Learning Development</h4>
+                            <p class="text-gray-300 text-sm">Pengembangan platform pembelajaran online untuk skripsi</p>
+                        </div>
+                        <div class="bg-indigo-500/10 p-4 rounded-xl border border-indigo-500/20">
+                            <h4 class="font-semibold text-indigo-400 mb-2">Content Creator</h4>
+                            <p class="text-gray-300 text-sm">Membuat konten edukatif tentang bahasa dan budaya Arab</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-purple-900/20 via-black/30 to-blue-900/20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16 animate-slide-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
+                    Pengalaman & Aktivitas
+                </h2>
+                <div class="w-32 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 mx-auto rounded-full"></div>
+                <p class="text-gray-300 mt-4 max-w-3xl mx-auto">
+                    Berbagai pengalaman organisasi, kepanitiaan, dan kegiatan yang telah membentuk karakter dan kemampuan
+                </p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Current Activity -->
+                <div class="animate-slide-right">
+                    <div class="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 backdrop-blur-lg rounded-3xl p-8 border border-cyan-500/30 transform hover:scale-102 transition-all duration-500">
+                        <div class="flex flex-col lg:flex-row items-start lg:items-center">
+                            <div class="flex-shrink-0 mb-4 lg:mb-0 lg:mr-6">
+                                <div class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-2xl flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                    <h3 class="text-2xl font-bold text-cyan-300">Pengembangan E-Learning Bahasa Arab</h3>
+                                    <span class="px-4 py-2 bg-gradient-to-r from-cyan-400 to-blue-400 text-black rounded-full text-sm font-bold mt-2 lg:mt-0">
+                                        2024 - Sekarang
+                                    </span>
+                                </div>
+                                <p class="text-lg text-gray-300 mb-4">Penelitian Tugas Akhir</p>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="bg-cyan-500/10 p-4 rounded-xl border border-cyan-500/20">
+                                        <h4 class="font-semibold text-cyan-400 mb-2">Fokus Penelitian</h4>
+                                        <p class="text-gray-300 text-sm">Pengembangan platform pembelajaran bahasa Arab online dengan metode interaktif dan gamifikasi</p>
+                                    </div>
+                                    <div class="bg-cyan-500/10 p-4 rounded-xl border border-cyan-500/20">
+                                        <h4 class="font-semibold text-cyan-400 mb-2">Teknologi</h4>
+                                        <p class="text-gray-300 text-sm">HTML, CSS, JavaScript, Database MySQL, dan framework pembelajaran modern</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organization Experience -->
+                <div class="animate-slide-left">
+                    <div class="bg-gradient-to-r from-purple-500/20 to-pink-500/20 backdrop-blur-lg rounded-3xl p-8 border border-purple-500/30 transform hover:scale-102 transition-all duration-500">
+                        <div class="flex flex-col lg:flex-row items-start lg:items-center">
+                            <div class="flex-shrink-0 mb-4 lg:mb-0 lg:mr-6">
+                                <div class="w-16 h-16 bg-gradient-to-br from-purple-400 to-pink-500 rounded-2xl flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                    <h3 class="text-2xl font-bold text-purple-300">Himpunan Mahasiswa Jurusan BSA</h3>
+                                    <span class="px-4 py-2 bg-gradient-to-r from-purple-400 to-pink-400 text-black rounded-full text-sm font-bold mt-2 lg:mt-0">
+                                        2023 - 2024
+                                    </span>
+                                </div>
+                                <p class="text-lg text-gray-300 mb-4">Sekretaris Departemen Akademik</p>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="bg-purple-500/10 p-4 rounded-xl border border-purple-500/20">
+                                        <h4 class="font-semibold text-purple-400 mb-2">Tanggung Jawab</h4>
+                                        <p class="text-gray-300 text-sm">Mengelola administrasi kegiatan akademik, seminar, dan workshop bahasa Arab</p>
+                                    </div>
+                                    <div class="bg-purple-500/10 p-4 rounded-xl border border-purple-500/20">
+                                        <h4 class="font-semibold text-purple-400 mb-2">Pencapaian</h4>
+                                        <p class="text-gray-300 text-sm">Meningkatkan partisipasi mahasiswa dalam kegiatan akademik sebesar 40%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Teaching Experience -->
+                <div class="animate-slide-right">
+                    <div class="bg-gradient-to-r from-green-500/20 to-cyan-500/20 backdrop-blur-lg rounded-3xl p-8 border border-green-500/30 transform hover:scale-102 transition-all duration-500">
+                        <div class="flex flex-col lg:flex-row items-start lg:items-center">
+                            <div class="flex-shrink-0 mb-4 lg:mb-0 lg:mr-6">
+                                <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-cyan-500 rounded-2xl flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                    <h3 class="text-2xl font-bold text-green-300">Tutor Bahasa Arab</h3>
+                                    <span class="px-4 py-2 bg-gradient-to-r from-green-400 to-cyan-400 text-black rounded-full text-sm font-bold mt-2 lg:mt-0">
+                                        2022 - Sekarang
+                                    </span>
+                                </div>
+                                <p class="text-lg text-gray-300 mb-4">Peer Tutor & Community Instructor</p>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="bg-green-500/10 p-4 rounded-xl border border-green-500/20">
+                                        <h4 class="font-semibold text-green-400 mb-2">Bidang Mengajar</h4>
+                                        <p class="text-gray-300 text-sm">Nahwu, Shorof, Insya', dan Percakapan Bahasa Arab untuk berbagai tingkatan</p>
+                                    </div>
+                                    <div class="bg-green-500/10 p-4 rounded-xl border border-green-500/20">
+                                        <h4 class="font-semibold text-green-400 mb-2">Metodologi</h4>
+                                        <p class="text-gray-300 text-sm">Pendekatan komunikatif dengan integrasi teknologi dan gamifikasi</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Organization -->
+                <div class="animate-slide-left">
+                    <div class="bg-gradient-to-r from-yellow-500/20 to-orange-500/20 backdrop-blur-lg rounded-3xl p-8 border border-yellow-500/30 transform hover:scale-102 transition-all duration-500">
+                        <div class="flex flex-col lg:flex-row items-start lg:items-center">
+                            <div class="flex-shrink-0 mb-4 lg:mb-0 lg:mr-6">
+                                <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3a4 4 0 118 0v4m-8 0h8m-8 0H3a2 2 0 00-2 2v9a2 2 0 002 2h18a2 2 0 002-2V9a2 2 0 00-2-2h-3m-8 0V7"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                    <h3 class="text-2xl font-bold text-yellow-300">Event Organizer</h3>
+                                    <span class="px-4 py-2 bg-gradient-to-r from-yellow-400 to-orange-400 text-black rounded-full text-sm font-bold mt-2 lg:mt-0">
+                                        2023 - 2024
+                                    </span>
+                                </div>
+                                <p class="text-lg text-gray-300 mb-4">Koordinator Acara Akademik</p>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="bg-yellow-500/10 p-4 rounded-xl border border-yellow-500/20">
+                                        <h4 class="font-semibold text-yellow-400 mb-2">Event Terorganisir</h4>
+                                        <p class="text-gray-300 text-sm">Seminar Linguistik Arab, Workshop Sastra, Kompetisi Debat Bahasa Arab</p>
+                                    </div>
+                                    <div class="bg-yellow-500/10 p-4 rounded-xl border border-yellow-500/20">
+                                        <h4 class="font-semibold text-yellow-400 mb-2">Partisipan</h4>
+                                        <p class="text-gray-300 text-sm">Lebih dari 500 peserta dari berbagai universitas di Jawa Timur</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-purple-900/30 to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16 animate-slide-up">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">
+                    Mari Berkolaborasi
+                </h2>
+                <div class="w-32 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto rounded-full"></div>
+                <p class="text-gray-300 mt-6 max-w-3xl mx-auto text-lg">
+                    Saya terbuka untuk diskusi, kolaborasi penelitian, atau berbagi pengalaman tentang bahasa Arab, sastra, dan budaya Islam. Mari berkenalan!
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Contact Info -->
+                <div class="space-y-8 animate-slide-right">
+                    <div class="bg-gradient-to-r from-white/10 to-pink-500/10 backdrop-blur-lg rounded-3xl p-8 border border-pink-500/30 transform hover:scale-105 transition-all duration-500">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-purple-500 rounded-2xl flex items-center justify-center mr-4">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-pink-300 mb-2">Email</h3>
+                                <p class="text-gray-300">isyti.aisyan@student.uin-malang.ac.id</p>
+                                <p class="text-gray-400 text-sm">Personal: isyti.rozana@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-white/10 to-cyan-500/10 backdrop-blur-lg rounded-3xl p-8 border border-cyan-500/30 transform hover:scale-105 transition-all duration-500">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-2xl flex items-center justify-center mr-4">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-cyan-300 mb-2">Lokasi</h3>
+                                <p class="text-gray-300">Malang, Jawa Timur, Indonesia</p>
+                                <p class="text-gray-400 text-sm">UIN Maulana Malik Ibrahim Malang</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-white/10 to-green-500/10 backdrop-blur-lg rounded-3xl p-8 border border-green-500/30 transform hover:scale-105 transition-all duration-500">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-cyan-500 rounded-2xl flex items-center justify-center mr-4">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-green-300 mb-2">Social Media</h3>
+                                <p class="text-gray-300">@isytiaisyan</p>
+                                <p class="text-gray-400 text-sm">Instagram, LinkedIn, Academia.edu</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="animate-slide-left">
+                    <div class="bg-gradient-to-br from-white/10 to-purple-500/10 backdrop-blur-lg rounded-3xl p-8 border border-purple-500/30">
+                        <h3 class="text-2xl font-bold text-purple-300 mb-6 text-center">Kirim Pesan</h3>
+                        <form class="space-y-6">
+                            <div>
+                                <label class="block text-gray-300 text-sm font-medium mb-2">Nama Lengkap</label>
+                                <input type="text" class="w-full px-4 py-3 bg-white/10 border border-purple-500/30 rounded-xl focus:ring-2 focus:ring-purple-400 focus:border-transparent text-white placeholder-gray-400 transition-all duration-300" placeholder="Masukkan nama Anda">
+                            </div>
+                            <div>
+                                <label class="block text-gray-300 text-sm font-medium mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 bg-white/10 border border-purple-500/30 rounded-xl focus:ring-2 focus:ring-purple-400 focus:border-transparent text-white placeholder-gray-400 transition-all duration-300" placeholder="email@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-gray-300 text-sm font-medium mb-2">Subjek</label>
+                                <select class="w-full px-4 py-3 bg-white/10 border border-purple-500/30 rounded-xl focus:ring-2 focus:ring-purple-400 focus:border-transparent text-white transition-all duration-300">
+                                    <option value="" class="text-gray-900">Pilih kategori</option>
+                                    <option value="academic" class="text-gray-900">Diskusi Akademik</option>
+                                    <option value="collaboration" class="text-gray-900">Kolaborasi Penelitian</option>
+                                    <option value="teaching" class="text-gray-900">Konsultasi Pembelajaran</option>
+                                    <option value="other" class="text-gray-900">Lainnya</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-gray-300 text-sm font-medium mb-2">Pesan</label>
+                                <textarea rows="5" class="w-full px-4 py-3 bg-white/10 border border-purple-500/30 rounded-xl focus:ring-2 focus:ring-purple-400 focus:border-transparent text-white placeholder-gray-400 transition-all duration-300 resize-none" placeholder="Tulis pesan Anda disini..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-xl hover:from-purple-600 hover:to-pink-600 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-purple-500/25">
+                                <span class="flex items-center justify-center">
+                                    Kirim Pesan
+                                    <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                                    </svg>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black/50 border-t border-white/10 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="mb-8">
+                    <h3 class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent mb-4">
+                        Isyti 'Aisyan Rozana
+                    </h3>
+                    <p class="text-gray-400 mb-6 max-w-2xl mx-auto">
+                        Mahasiswa Bahasa dan Sastra Arab yang passionate dalam mengembangkan pemahaman mendalam tentang linguistik, sastra, dan budaya Arab serta berkontribusi dalam dunia akademis dan pendidikan.
+                    </p>
+                </div>
+                
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#" class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-12 h-12 bg-gradient-to-br from-pink-500 to-red-600 rounded-full flex items-center justify-center hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.348-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378 0 0-.599 2.282-.744 2.84-.282 1.065-1.044 2.393-1.549 3.202C9.644 23.812 10.813 24 12.017 24c6.624 0 11.99-5.367 11.99-11.987C24.007 5.367 18.641.001 12.017.001z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-full flex items-center justify-center hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-12 h-12 bg-gradient-to-br from-green-500 to-green-700 rounded-full flex items-center justify-center hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="border-t border-white/10 pt-8">
+                    <div class="flex flex-col md:flex-row justify-between items-center">
+                        <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                            © 2024 Isyti 'Aisyan Rozana. Dibuat dengan ❤️ untuk masa depan yang lebih cerah.
+                        </p>
+                        <div class="flex space-x-6 text-sm text-gray-400">
+                            <span>🎓 UIN Maulana Malik Ibrahim Malang</span>
+                            <span>📚 Bahasa & Sastra Arab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Particles CSS -->
+    <style>
+        .particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .particles::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(2px 2px at 20% 30%, #ffffff, transparent),
+                radial-gradient(2px 2px at 40% 70%, #00ffff, transparent),
+                radial-gradient(1px 1px at 90% 40%, #ff00ff, transparent),
+                radial-gradient(1px 1px at 50% 50%, #ffff00, transparent);
+            background-repeat: repeat;
+            background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px;
+            animation: float 20s linear infinite;
+        }
+
+        .nav-link {
+            position: relative;
+            color: #e5e7eb;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0;
+        }
+
+        .nav-link:hover {
+            color: #00ffff;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(90deg, #00ffff, #8b5cf6);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Smooth scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #00ffff, #8b5cf6);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(45deg, #8b5cf6, #00ffff);
+        }
+
+        /* Enhanced animations for mobile */
+        @media (max-width: 768px) {
+            .animate-slide-up,
+            .animate-slide-down,
+            .animate-slide-left,
+            .animate-slide-right {
+                animation-duration: 0.6s;
+            }
+        }
+
+        /* Intersection Observer animations */
+        .animate-slide-up,
+        .animate-slide-down,
+        .animate-slide-left,
+        .animate-slide-right {
+            opacity: 0;
+        }
+
+        .animate-slide-up.visible {
+            opacity: 1;
+            animation: slideUp 0.8s ease-out forwards;
+        }
+
+        .animate-slide-down.visible {
+            opacity: 1;
+            animation: slideDown 0.8s ease-out forwards;
+        }
+
+        .animate-slide-left.visible {
+            opacity: 1;
+            animation: slideLeft 0.8s ease-out forwards;
+        }
+
+        .animate-slide-right.visible {
+            opacity: 1;
+            animation: slideRight 0.8s ease-out forwards;
+        }
+    </style>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Enhanced navbar scroll effect
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > 100) {
+                navbar.classList.add('bg-black/40');
+                navbar.classList.remove('bg-black/20');
+            } else {
+                navbar.classList.add('bg-black/20');
+                navbar.classList.remove('bg-black/40');
+            }
+
+            // Hide navbar on scroll down, show on scroll up
+            if (scrollTop > lastScrollTop && scrollTop > 200) {
+                navbar.style.transform = 'translateY(-100%)';
+            } else {
+                navbar.style.transform = 'translateY(0)';
+            }
+            lastScrollTop = scrollTop;
+        });
+
+        // Enhanced Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    
+                    // Add stagger effect for multiple items
+                    const siblings = Array.from(entry.target.parentNode.children);
+                    const index = siblings.indexOf(entry.target);
+                    entry.target.style.animationDelay = `${index * 0.1}s`;
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.animate-slide-up, .animate-slide-down, .animate-slide-left, .animate-slide-right, .animate-zoom-in');
+            animatedElements.forEach(el => {
+                observer.observe(el);
+            });
+
+            // Add typing effect for hero text
+            const heroTitle = document.querySelector('h1');
+            if (heroTitle) {
+                const text = heroTitle.textContent;
+                heroTitle.textContent = '';
+                let i = 0;
+                
+                function typeWriter() {
+                    if (i < text.length) {
+                        heroTitle.textContent += text.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, 100);
+                    }
+                }
+                
+                setTimeout(typeWriter, 1000);
+            }
+        });
+
+        // Add parallax effect to hero section
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('#home');
+            if (hero) {
+                const rate = scrolled * -0.5;
+                hero.style.transform = `translateY(${rate}px)`;
+            }
+        });
+
+        // Add hover effects for skill bars
+        document.querySelectorAll('.skill-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                const bar = this.querySelector('.bg-gradient-to-r');
+                if (bar) {
+                    bar.style.transform = 'scaleX(1.05)';
+                    bar.style.transition = 'transform 0.3s ease';
+                }
+            });
+
+            item.addEventListener('mouseleave', function() {
+                const bar = this.querySelector('.bg-gradient-to-r');
+                if (bar) {
+                    bar.style.transform = 'scaleX(1)';
+                }
+            });
+        });
+
+        // Enhanced form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const button = this.querySelector('button[type="submit"]');
+            const originalText = button.innerHTML;
+            
+            // Show loading state
+            button.innerHTML = `
+                <span class="flex items-center justify-center">
+                    <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    Mengirim...
+                </span>
+            `;
+            button.disabled = true;
+
+            // Simulate form submission
+            setTimeout(() => {
+                button.innerHTML = `
+                    <span class="flex items-center justify-center">
+                        <svg class="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        Terkirim!
+                    </span>
+                `;
+                
+                setTimeout(() => {
+                    button.innerHTML = originalText;
+                    button.disabled = false;
+                    this.reset();
+                }, 2000);
+            }, 2000);
+        });
+
+        // Add dynamic background particles
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'absolute w-1 h-1 bg-white rounded-full opacity-50';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + '%';
+            particle.style.animation = `float ${Math.random() * 10 + 5}s infinite linear`;
+            
+            document.querySelector('.particles').appendChild(particle);
+            
+            setTimeout(() => {
+                particle.remove();
+            }, 15000);
+        }
+
+        // Create particles periodically
+        setInterval(createParticle, 500);
+    </script>
+</body>
+</html>
